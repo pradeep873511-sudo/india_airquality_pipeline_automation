@@ -1,0 +1,731 @@
+2026-12-16 15:22:10,094 | INFO | PIPELINE STARTED
+2026-12-16 15:22:10,095 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 15:23:10,545 | INFO | PIPELINE STARTED
+2026-12-16 15:23:10,545 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 15:24:51,863 | INFO |     Delhi: 2232 rows
+2026-12-16 15:24:51,864 | INFO |     Mumbai: 2232 rows
+2026-12-16 15:24:51,864 | INFO |     Bangalore: 2232 rows
+2026-12-16 15:24:51,864 | INFO |     Hyderabad: 2232 rows
+2026-12-16 15:24:51,865 | INFO |     Chennai: 2232 rows
+2026-12-16 15:24:51,865 | INFO |     Kolkata: 2232 rows
+2026-12-16 15:24:51,865 | INFO |     Pune: 2232 rows
+2026-12-16 15:24:51,866 | INFO |     Ahmedabad: 2232 rows
+2026-12-16 15:24:51,866 | INFO |     Jaipur: 2232 rows
+2026-12-16 15:24:51,882 | INFO |     Lucknow: 2232 rows
+2026-12-16 15:24:51,882 | INFO |     Kanpur: 2232 rows
+2026-12-16 15:24:51,882 | INFO |     Nagpur: 2232 rows
+2026-12-16 15:24:51,883 | INFO |     Indore: 2232 rows
+2026-12-16 15:24:51,883 | INFO |     Bhopal: 2232 rows
+2026-12-16 15:24:51,884 | INFO |     Patna: 2232 rows
+2026-12-16 15:24:51,885 | INFO |     Vadodara: 2232 rows
+2026-12-16 15:24:51,886 | INFO |     Surat: 2232 rows
+2026-12-16 15:24:51,887 | INFO |     Visakhapatnam: 2232 rows
+2026-12-16 15:24:51,887 | INFO |     Coimbatore: 2232 rows
+2026-12-16 15:24:51,887 | INFO |     Kochi: 2232 rows
+2026-12-16 15:24:51,888 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-16 15:24:51,888 | INFO |     Chandigarh: 2232 rows
+2026-12-16 15:24:51,888 | INFO |     Amritsar: 2232 rows
+2026-12-16 15:24:51,888 | INFO |     Ludhiana: 2232 rows
+2026-12-16 15:24:51,888 | INFO |     Guwahati: 2232 rows
+2026-12-16 15:24:51,889 | INFO |     Bhubaneswar: 2232 rows
+2026-12-16 15:24:51,889 | INFO |     Ranchi: 2232 rows
+2026-12-16 15:24:51,889 | INFO |     Raipur: 2232 rows
+2026-12-16 15:24:51,889 | INFO |     Dehradun: 2232 rows
+2026-12-16 15:24:51,891 | INFO |     Tirupati: 2232 rows
+2026-12-16 15:24:51,893 | INFO |     Vijayawada: 2232 rows
+2026-12-16 15:24:51,896 | INFO |     Madurai: 2232 rows
+2026-12-16 15:24:51,896 | INFO |     Mysuru: 2232 rows
+2026-12-16 15:24:51,897 | INFO |     Varanasi: 2232 rows
+2026-12-16 15:24:51,898 | INFO |     Agra: 2232 rows
+2026-12-16 15:24:51,898 | INFO |     Meerut: 2232 rows
+2026-12-16 15:24:51,899 | INFO |     Ghaziabad: 2232 rows
+2026-12-16 15:24:51,900 | INFO |     Faridabad: 2232 rows
+2026-12-16 15:24:51,900 | INFO |     Gurugram: 2232 rows
+2026-12-16 15:24:51,901 | INFO |     Noida: 2232 rows
+2026-12-16 15:24:51,902 | INFO |     Total size: 4.9 MB
+2026-12-16 15:24:51,903 | INFO | DONE 1. Extract (API to raw JSON) in 101 seconds
+2026-12-16 15:24:51,904 | INFO | Quality check passed: 40 raw files
+2026-12-16 15:24:51,905 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-16 15:25:18,923 | INFO |     CLEANING REPORT
+2026-12-16 15:25:18,924 | INFO |     Raw rows: 89280
+2026-12-16 15:25:18,924 | INFO |     After removing duplicate city+hour: 89280
+2026-12-16 15:25:18,924 | INFO |     After removing rows with empty values: 89280
+2026-12-16 15:25:18,924 | INFO |     After removing the incomplete last day: 88320
+2026-12-16 15:25:18,924 | INFO |     After removing negative readings: 88320
+2026-12-16 15:25:18,924 | INFO |     Top 5 highest PM10 readings
+2026-12-16 15:25:18,924 | INFO |     +---------+-------------------+------+
+2026-12-16 15:25:18,925 | INFO |     |city     |time               |pm10  |
+2026-12-16 15:25:18,925 | INFO |     +---------+-------------------+------+
+2026-12-16 15:25:18,925 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-16 15:25:18,925 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:25:18,925 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:25:18,925 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-16 15:25:18,925 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-16 15:25:18,925 | INFO |     +---------+-------------------+------+
+2026-12-16 15:25:18,925 | INFO |     only showing top 5 rows
+2026-12-16 15:25:18,925 | INFO |     Top 5 highest ozone readings
+2026-12-16 15:25:18,926 | INFO |     +------+-------------------+-----+
+2026-12-16 15:25:18,926 | INFO |     |city  |time               |ozone|
+2026-12-16 15:25:18,926 | INFO |     +------+-------------------+-----+
+2026-12-16 15:25:18,926 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-16 15:25:18,926 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-16 15:25:18,926 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-16 15:25:18,926 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-16 15:25:18,926 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-16 15:25:18,927 | INFO |     +------+-------------------+-----+
+2026-12-16 15:25:18,927 | INFO |     only showing top 5 rows
+2026-12-16 15:25:18,927 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-16 15:25:18,927 | INFO |     Rows read back: 88320
+2026-12-16 15:25:18,927 | INFO | DONE 2. Clean (PySpark to Parquet) in 27 seconds
+2026-12-16 15:25:18,927 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-16 15:25:18,997 | ERROR | FAILED 3. Summarise (PySpark to CSV) after 0 seconds
+2026-12-16 15:25:18,997 | ERROR |     C:\Users\prade\OneDrive\Desktop\pyspark_practice\.venv\Scripts\python.exe: can't open file 'c:\\Users\\prade\\OneDrive\\Desktop\\pyspark_practice\\airquality_pipeline\\summarise_airquality.py': [Errno 2] No such file or directory
+2026-12-16 15:25:18,997 | ERROR | PIPELINE STOPPED. Fix the failed step and run again.
+2026-12-16 15:29:48,350 | INFO | PIPELINE STARTED
+2026-12-16 15:29:48,350 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 15:31:23,670 | INFO |     Delhi: 2232 rows
+2026-12-16 15:31:23,671 | INFO |     Mumbai: 2232 rows
+2026-12-16 15:31:23,671 | INFO |     Bangalore: 2232 rows
+2026-12-16 15:31:23,671 | INFO |     Hyderabad: 2232 rows
+2026-12-16 15:31:23,672 | INFO |     Chennai: 2232 rows
+2026-12-16 15:31:23,672 | INFO |     Kolkata: 2232 rows
+2026-12-16 15:31:23,672 | INFO |     Pune: 2232 rows
+2026-12-16 15:31:23,672 | INFO |     Ahmedabad: 2232 rows
+2026-12-16 15:31:23,673 | INFO |     Jaipur: 2232 rows
+2026-12-16 15:31:23,673 | INFO |     Lucknow: 2232 rows
+2026-12-16 15:31:23,673 | INFO |     Kanpur: 2232 rows
+2026-12-16 15:31:23,673 | INFO |     Nagpur: 2232 rows
+2026-12-16 15:31:23,673 | INFO |     Indore: 2232 rows
+2026-12-16 15:31:23,674 | INFO |     Bhopal: 2232 rows
+2026-12-16 15:31:23,674 | INFO |     Patna: 2232 rows
+2026-12-16 15:31:23,674 | INFO |     Vadodara: 2232 rows
+2026-12-16 15:31:23,675 | INFO |     Surat: 2232 rows
+2026-12-16 15:31:23,675 | INFO |     Visakhapatnam: 2232 rows
+2026-12-16 15:31:23,675 | INFO |     Coimbatore: 2232 rows
+2026-12-16 15:31:23,676 | INFO |     Kochi: 2232 rows
+2026-12-16 15:31:23,676 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-16 15:31:23,677 | INFO |     Chandigarh: 2232 rows
+2026-12-16 15:31:23,677 | INFO |     Amritsar: 2232 rows
+2026-12-16 15:31:23,678 | INFO |     Ludhiana: 2232 rows
+2026-12-16 15:31:23,678 | INFO |     Guwahati: 2232 rows
+2026-12-16 15:31:23,679 | INFO |     Bhubaneswar: 2232 rows
+2026-12-16 15:31:23,679 | INFO |     Ranchi: 2232 rows
+2026-12-16 15:31:23,680 | INFO |     Raipur: 2232 rows
+2026-12-16 15:31:23,680 | INFO |     Dehradun: 2232 rows
+2026-12-16 15:31:23,681 | INFO |     Tirupati: 2232 rows
+2026-12-16 15:31:23,681 | INFO |     Vijayawada: 2232 rows
+2026-12-16 15:31:23,682 | INFO |     Madurai: 2232 rows
+2026-12-16 15:31:23,685 | INFO |     Mysuru: 2232 rows
+2026-12-16 15:31:23,686 | INFO |     Varanasi: 2232 rows
+2026-12-16 15:31:23,686 | INFO |     Agra: 2232 rows
+2026-12-16 15:31:23,686 | INFO |     Meerut: 2232 rows
+2026-12-16 15:31:23,687 | INFO |     Ghaziabad: 2232 rows
+2026-12-16 15:31:23,688 | INFO |     Faridabad: 2232 rows
+2026-12-16 15:31:23,688 | INFO |     Gurugram: 2232 rows
+2026-12-16 15:31:23,688 | INFO |     Noida: 2232 rows
+2026-12-16 15:31:23,689 | INFO |     Total size: 4.9 MB
+2026-12-16 15:31:23,689 | INFO | DONE 1. Extract (API to raw JSON) in 95 seconds
+2026-12-16 15:31:23,690 | INFO | Quality check passed: 40 raw files
+2026-12-16 15:31:23,691 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-16 15:31:52,036 | INFO |     CLEANING REPORT
+2026-12-16 15:31:52,036 | INFO |     Raw rows: 89280
+2026-12-16 15:31:52,036 | INFO |     After removing duplicate city+hour: 89280
+2026-12-16 15:31:52,037 | INFO |     After removing rows with empty values: 89280
+2026-12-16 15:31:52,037 | INFO |     After removing the incomplete last day: 88320
+2026-12-16 15:31:52,037 | INFO |     After removing negative readings: 88320
+2026-12-16 15:31:52,037 | INFO |     Top 5 highest PM10 readings
+2026-12-16 15:31:52,037 | INFO |     +---------+-------------------+------+
+2026-12-16 15:31:52,038 | INFO |     |city     |time               |pm10  |
+2026-12-16 15:31:52,038 | INFO |     +---------+-------------------+------+
+2026-12-16 15:31:52,038 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-16 15:31:52,038 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:31:52,038 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:31:52,038 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-16 15:31:52,038 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-16 15:31:52,039 | INFO |     +---------+-------------------+------+
+2026-12-16 15:31:52,039 | INFO |     only showing top 5 rows
+2026-12-16 15:31:52,039 | INFO |     Top 5 highest ozone readings
+2026-12-16 15:31:52,039 | INFO |     +------+-------------------+-----+
+2026-12-16 15:31:52,039 | INFO |     |city  |time               |ozone|
+2026-12-16 15:31:52,040 | INFO |     +------+-------------------+-----+
+2026-12-16 15:31:52,040 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-16 15:31:52,040 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-16 15:31:52,040 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-16 15:31:52,040 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-16 15:31:52,040 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-16 15:31:52,040 | INFO |     +------+-------------------+-----+
+2026-12-16 15:31:52,041 | INFO |     only showing top 5 rows
+2026-12-16 15:31:52,041 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-16 15:31:52,041 | INFO |     Rows read back: 88320
+2026-12-16 15:31:52,041 | INFO | DONE 2. Clean (PySpark to Parquet) in 28 seconds
+2026-12-16 15:31:52,041 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-16 15:31:52,120 | ERROR | FAILED 3. Summarise (PySpark to CSV) after 0 seconds
+2026-12-16 15:31:52,120 | ERROR |     C:\Users\prade\OneDrive\Desktop\pyspark_practice\.venv\Scripts\python.exe: can't open file 'c:\\Users\\prade\\OneDrive\\Desktop\\pyspark_practice\\airquality_pipeline\\summarize_airquality.py': [Errno 2] No such file or directory
+2026-12-16 15:31:52,121 | ERROR | PIPELINE STOPPED. Fix the failed step and run again.
+2026-12-16 15:35:50,839 | INFO | PIPELINE STARTED
+2026-12-16 15:35:50,840 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 15:37:21,666 | INFO |     Delhi: 2232 rows
+2026-12-16 15:37:21,667 | INFO |     Mumbai: 2232 rows
+2026-12-16 15:37:21,667 | INFO |     Bangalore: 2232 rows
+2026-12-16 15:37:21,667 | INFO |     Hyderabad: 2232 rows
+2026-12-16 15:37:21,668 | INFO |     Chennai: 2232 rows
+2026-12-16 15:37:21,668 | INFO |     Kolkata: 2232 rows
+2026-12-16 15:37:21,668 | INFO |     Pune: 2232 rows
+2026-12-16 15:37:21,668 | INFO |     Ahmedabad: 2232 rows
+2026-12-16 15:37:21,668 | INFO |     Jaipur: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Lucknow: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Kanpur: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Nagpur: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Indore: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Bhopal: 2232 rows
+2026-12-16 15:37:21,669 | INFO |     Patna: 2232 rows
+2026-12-16 15:37:21,670 | INFO |     Vadodara: 2232 rows
+2026-12-16 15:37:21,670 | INFO |     Surat: 2232 rows
+2026-12-16 15:37:21,670 | INFO |     Visakhapatnam: 2232 rows
+2026-12-16 15:37:21,671 | INFO |     Coimbatore: 2232 rows
+2026-12-16 15:37:21,671 | INFO |     Kochi: 2232 rows
+2026-12-16 15:37:21,671 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-16 15:37:21,672 | INFO |     Chandigarh: 2232 rows
+2026-12-16 15:37:21,672 | INFO |     Amritsar: 2232 rows
+2026-12-16 15:37:21,673 | INFO |     Ludhiana: 2232 rows
+2026-12-16 15:37:21,674 | INFO |     Guwahati: 2232 rows
+2026-12-16 15:37:21,675 | INFO |     Bhubaneswar: 2232 rows
+2026-12-16 15:37:21,675 | INFO |     Ranchi: 2232 rows
+2026-12-16 15:37:21,676 | INFO |     Raipur: 2232 rows
+2026-12-16 15:37:21,676 | INFO |     Dehradun: 2232 rows
+2026-12-16 15:37:21,676 | INFO |     Tirupati: 2232 rows
+2026-12-16 15:37:21,677 | INFO |     Vijayawada: 2232 rows
+2026-12-16 15:37:21,677 | INFO |     Madurai: 2232 rows
+2026-12-16 15:37:21,678 | INFO |     Mysuru: 2232 rows
+2026-12-16 15:37:21,679 | INFO |     Varanasi: 2232 rows
+2026-12-16 15:37:21,680 | INFO |     Agra: 2232 rows
+2026-12-16 15:37:21,680 | INFO |     Meerut: 2232 rows
+2026-12-16 15:37:21,680 | INFO |     Ghaziabad: 2232 rows
+2026-12-16 15:37:21,681 | INFO |     Faridabad: 2232 rows
+2026-12-16 15:37:21,681 | INFO |     Gurugram: 2232 rows
+2026-12-16 15:37:21,681 | INFO |     Noida: 2232 rows
+2026-12-16 15:37:21,682 | INFO |     Total size: 4.9 MB
+2026-12-16 15:37:21,682 | INFO | DONE 1. Extract (API to raw JSON) in 91 seconds
+2026-12-16 15:37:21,683 | INFO | Quality check passed: 40 raw files
+2026-12-16 15:37:21,684 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-16 15:37:45,880 | INFO |     CLEANING REPORT
+2026-12-16 15:37:45,880 | INFO |     Raw rows: 89280
+2026-12-16 15:37:45,880 | INFO |     After removing duplicate city+hour: 89280
+2026-12-16 15:37:45,880 | INFO |     After removing rows with empty values: 89280
+2026-12-16 15:37:45,880 | INFO |     After removing the incomplete last day: 88320
+2026-12-16 15:37:45,880 | INFO |     After removing negative readings: 88320
+2026-12-16 15:37:45,880 | INFO |     Top 5 highest PM10 readings
+2026-12-16 15:37:45,881 | INFO |     +---------+-------------------+------+
+2026-12-16 15:37:45,881 | INFO |     |city     |time               |pm10  |
+2026-12-16 15:37:45,881 | INFO |     +---------+-------------------+------+
+2026-12-16 15:37:45,881 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-16 15:37:45,881 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:37:45,881 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:37:45,881 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-16 15:37:45,881 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-16 15:37:45,881 | INFO |     +---------+-------------------+------+
+2026-12-16 15:37:45,882 | INFO |     only showing top 5 rows
+2026-12-16 15:37:45,882 | INFO |     Top 5 highest ozone readings
+2026-12-16 15:37:45,882 | INFO |     +------+-------------------+-----+
+2026-12-16 15:37:45,882 | INFO |     |city  |time               |ozone|
+2026-12-16 15:37:45,882 | INFO |     +------+-------------------+-----+
+2026-12-16 15:37:45,882 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-16 15:37:45,882 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-16 15:37:45,882 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-16 15:37:45,882 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-16 15:37:45,882 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-16 15:37:45,883 | INFO |     +------+-------------------+-----+
+2026-12-16 15:37:45,883 | INFO |     only showing top 5 rows
+2026-12-16 15:37:45,883 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-16 15:37:45,883 | INFO |     Rows read back: 88320
+2026-12-16 15:37:45,883 | INFO | DONE 2. Clean (PySpark to Parquet) in 24 seconds
+2026-12-16 15:37:45,883 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-16 15:37:45,948 | ERROR | FAILED 3. Summarise (PySpark to CSV) after 0 seconds
+2026-12-16 15:37:45,948 | ERROR |     C:\Users\prade\OneDrive\Desktop\pyspark_practice\.venv\Scripts\python.exe: can't open file 'c:\\Users\\prade\\OneDrive\\Desktop\\pyspark_practice\\airquality_pipeline\\summarize_airquality.py': [Errno 2] No such file or directory
+2026-12-16 15:37:45,949 | ERROR | PIPELINE STOPPED. Fix the failed step and run again.
+2026-12-16 15:38:39,791 | INFO | PIPELINE STARTED
+2026-12-16 15:38:39,792 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 15:40:15,756 | INFO |     Delhi: 2232 rows
+2026-12-16 15:40:15,757 | INFO |     Mumbai: 2232 rows
+2026-12-16 15:40:15,757 | INFO |     Bangalore: 2232 rows
+2026-12-16 15:40:15,758 | INFO |     Hyderabad: 2232 rows
+2026-12-16 15:40:15,758 | INFO |     Chennai: 2232 rows
+2026-12-16 15:40:15,758 | INFO |     Kolkata: 2232 rows
+2026-12-16 15:40:15,758 | INFO |     Pune: 2232 rows
+2026-12-16 15:40:15,759 | INFO |     Ahmedabad: 2232 rows
+2026-12-16 15:40:15,759 | INFO |     Jaipur: 2232 rows
+2026-12-16 15:40:15,759 | INFO |     Lucknow: 2232 rows
+2026-12-16 15:40:15,759 | INFO |     Kanpur: 2232 rows
+2026-12-16 15:40:15,760 | INFO |     Nagpur: 2232 rows
+2026-12-16 15:40:15,760 | INFO |     Indore: 2232 rows
+2026-12-16 15:40:15,760 | INFO |     Bhopal: 2232 rows
+2026-12-16 15:40:15,760 | INFO |     Patna: 2232 rows
+2026-12-16 15:40:15,760 | INFO |     Vadodara: 2232 rows
+2026-12-16 15:40:15,761 | INFO |     Surat: 2232 rows
+2026-12-16 15:40:15,761 | INFO |     Visakhapatnam: 2232 rows
+2026-12-16 15:40:15,763 | INFO |     Coimbatore: 2232 rows
+2026-12-16 15:40:15,764 | INFO |     Kochi: 2232 rows
+2026-12-16 15:40:15,764 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-16 15:40:15,765 | INFO |     Chandigarh: 2232 rows
+2026-12-16 15:40:15,765 | INFO |     Amritsar: 2232 rows
+2026-12-16 15:40:15,766 | INFO |     Ludhiana: 2232 rows
+2026-12-16 15:40:15,767 | INFO |     Guwahati: 2232 rows
+2026-12-16 15:40:15,767 | INFO |     Bhubaneswar: 2232 rows
+2026-12-16 15:40:15,768 | INFO |     Ranchi: 2232 rows
+2026-12-16 15:40:15,768 | INFO |     Raipur: 2232 rows
+2026-12-16 15:40:15,769 | INFO |     Dehradun: 2232 rows
+2026-12-16 15:40:15,769 | INFO |     Tirupati: 2232 rows
+2026-12-16 15:40:15,769 | INFO |     Vijayawada: 2232 rows
+2026-12-16 15:40:15,770 | INFO |     Madurai: 2232 rows
+2026-12-16 15:40:15,770 | INFO |     Mysuru: 2232 rows
+2026-12-16 15:40:15,770 | INFO |     Varanasi: 2232 rows
+2026-12-16 15:40:15,771 | INFO |     Agra: 2232 rows
+2026-12-16 15:40:15,771 | INFO |     Meerut: 2232 rows
+2026-12-16 15:40:15,771 | INFO |     Ghaziabad: 2232 rows
+2026-12-16 15:40:15,771 | INFO |     Faridabad: 2232 rows
+2026-12-16 15:40:15,772 | INFO |     Gurugram: 2232 rows
+2026-12-16 15:40:15,772 | INFO |     Noida: 2232 rows
+2026-12-16 15:40:15,772 | INFO |     Total size: 4.9 MB
+2026-12-16 15:40:15,774 | INFO | DONE 1. Extract (API to raw JSON) in 96 seconds
+2026-12-16 15:40:15,778 | INFO | Quality check passed: 40 raw files
+2026-12-16 15:40:15,779 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-16 15:40:40,383 | INFO |     CLEANING REPORT
+2026-12-16 15:40:40,383 | INFO |     Raw rows: 89280
+2026-12-16 15:40:40,384 | INFO |     After removing duplicate city+hour: 89280
+2026-12-16 15:40:40,384 | INFO |     After removing rows with empty values: 89280
+2026-12-16 15:40:40,384 | INFO |     After removing the incomplete last day: 88320
+2026-12-16 15:40:40,384 | INFO |     After removing negative readings: 88320
+2026-12-16 15:40:40,384 | INFO |     Top 5 highest PM10 readings
+2026-12-16 15:40:40,384 | INFO |     +---------+-------------------+------+
+2026-12-16 15:40:40,384 | INFO |     |city     |time               |pm10  |
+2026-12-16 15:40:40,384 | INFO |     +---------+-------------------+------+
+2026-12-16 15:40:40,384 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-16 15:40:40,384 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:40:40,384 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-16 15:40:40,384 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-16 15:40:40,385 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-16 15:40:40,385 | INFO |     +---------+-------------------+------+
+2026-12-16 15:40:40,385 | INFO |     only showing top 5 rows
+2026-12-16 15:40:40,385 | INFO |     Top 5 highest ozone readings
+2026-12-16 15:40:40,385 | INFO |     +------+-------------------+-----+
+2026-12-16 15:40:40,385 | INFO |     |city  |time               |ozone|
+2026-12-16 15:40:40,386 | INFO |     +------+-------------------+-----+
+2026-12-16 15:40:40,386 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-16 15:40:40,386 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-16 15:40:40,386 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-16 15:40:40,386 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-16 15:40:40,386 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-16 15:40:40,386 | INFO |     +------+-------------------+-----+
+2026-12-16 15:40:40,386 | INFO |     only showing top 5 rows
+2026-12-16 15:40:40,386 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-16 15:40:40,387 | INFO |     Rows read back: 88320
+2026-12-16 15:40:40,387 | INFO | DONE 2. Clean (PySpark to Parquet) in 25 seconds
+2026-12-16 15:40:40,387 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-16 15:41:16,181 | INFO |     Saved daily_city: 3680 rows
+2026-12-16 15:41:16,181 | INFO |     Saved city_ranking: 40 rows
+2026-12-16 15:41:16,181 | INFO |     Saved hourly_pattern: 24 rows
+2026-12-16 15:41:16,182 | INFO |     Saved monthly_trend: 4 rows
+2026-12-16 15:41:16,182 | INFO |     Most polluted 10 cities (avg PM2.5)
+2026-12-16 15:41:16,182 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,183 | INFO |     |city     |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-16 15:41:16,183 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,183 | INFO |     |Faridabad|103.2   |221.8         |24                     |92  |1   |
+2026-12-16 15:41:16,183 | INFO |     |Gurugram |103.2   |221.8         |24                     |92  |1   |
+2026-12-16 15:41:16,184 | INFO |     |Noida    |103.2   |221.8         |24                     |92  |1   |
+2026-12-16 15:41:16,184 | INFO |     |Delhi    |90.7    |178.1         |20                     |92  |2   |
+2026-12-16 15:41:16,184 | INFO |     |Agra     |87.9    |215.6         |20                     |92  |3   |
+2026-12-16 15:41:16,184 | INFO |     |Amritsar |86.5    |226.2         |19                     |92  |4   |
+2026-12-16 15:41:16,185 | INFO |     |Meerut   |85.3    |170.4         |18                     |92  |5   |
+2026-12-16 15:41:16,185 | INFO |     |Ghaziabad|85.3    |170.4         |18                     |92  |5   |
+2026-12-16 15:41:16,185 | INFO |     |Lucknow  |79.8    |212.9         |18                     |92  |6   |
+2026-12-16 15:41:16,185 | INFO |     |Patna    |79.7    |187.4         |21                     |92  |7   |
+2026-12-16 15:41:16,186 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,186 | INFO |     only showing top 10 rows
+2026-12-16 15:41:16,186 | INFO |     Cleanest 5 cities
+2026-12-16 15:41:16,187 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,187 | INFO |     |city              |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-16 15:41:16,187 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,187 | INFO |     |Thiruvananthapuram|18.1    |46.0          |0                      |92  |35  |
+2026-12-16 15:41:16,187 | INFO |     |Mysuru            |19.9    |51.5          |0                      |92  |34  |
+2026-12-16 15:41:16,188 | INFO |     |Coimbatore        |20.7    |50.4          |0                      |92  |33  |
+2026-12-16 15:41:16,188 | INFO |     |Bangalore         |23.7    |65.6          |0                      |92  |32  |
+2026-12-16 15:41:16,188 | INFO |     |Chennai           |25.1    |69.9          |0                      |92  |31  |
+2026-12-16 15:41:16,189 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 15:41:16,189 | INFO |     only showing top 5 rows
+2026-12-16 15:41:16,189 | INFO |     Average PM2.5 by hour of day
+2026-12-16 15:41:16,189 | INFO |     +----+--------+
+2026-12-16 15:41:16,189 | INFO |     |hour|avg_pm25|
+2026-12-16 15:41:16,189 | INFO |     +----+--------+
+2026-12-16 15:41:16,190 | INFO |     |   0|    62.9|
+2026-12-16 15:41:16,190 | INFO |     |   1|    61.6|
+2026-12-16 15:41:16,190 | INFO |     |   2|    60.4|
+2026-12-16 15:41:16,190 | INFO |     |   3|    59.4|
+2026-12-16 15:41:16,190 | INFO |     |   4|    58.6|
+2026-12-16 15:41:16,191 | INFO |     |   5|    59.0|
+2026-12-16 15:41:16,191 | INFO |     |   6|    61.2|
+2026-12-16 15:41:16,191 | INFO |     |   7|    62.4|
+2026-12-16 15:41:16,191 | INFO |     |   8|    58.1|
+2026-12-16 15:41:16,191 | INFO |     |   9|    52.1|
+2026-12-16 15:41:16,191 | INFO |     |  10|    47.2|
+2026-12-16 15:41:16,192 | INFO |     |  11|    43.5|
+2026-12-16 15:41:16,192 | INFO |     |  12|    41.1|
+2026-12-16 15:41:16,192 | INFO |     |  13|    39.6|
+2026-12-16 15:41:16,192 | INFO |     |  14|    38.7|
+2026-12-16 15:41:16,192 | INFO |     |  15|    38.3|
+2026-12-16 15:41:16,192 | INFO |     |  16|    39.6|
+2026-12-16 15:41:16,192 | INFO |     |  17|    47.7|
+2026-12-16 15:41:16,193 | INFO |     |  18|    53.4|
+2026-12-16 15:41:16,193 | INFO |     |  19|    58.1|
+2026-12-16 15:41:16,193 | INFO |     |  20|    61.5|
+2026-12-16 15:41:16,193 | INFO |     |  21|    63.9|
+2026-12-16 15:41:16,193 | INFO |     |  22|    65.3|
+2026-12-16 15:41:16,193 | INFO |     |  23|    64.8|
+2026-12-16 15:41:16,194 | INFO |     +----+--------+
+2026-12-16 15:41:16,194 | INFO |     Average PM2.5 by month
+2026-12-16 15:41:16,194 | INFO |     +-------+--------+-----+
+2026-12-16 15:41:16,194 | INFO |     |  month|avg_pm25|hours|
+2026-12-16 15:41:16,194 | INFO |     +-------+--------+-----+
+2026-12-16 15:41:16,195 | INFO |     |2026-09|    32.1|15360|
+2026-12-16 15:41:16,195 | INFO |     |2026-10|    46.2|29760|
+2026-12-16 15:41:16,195 | INFO |     |2026-11|    66.7|28800|
+2026-12-16 15:41:16,195 | INFO |     |2026-12|    68.8|14400|
+2026-12-16 15:41:16,196 | INFO |     +-------+--------+-----+
+2026-12-16 15:41:16,196 | INFO |     City-days in each category
+2026-12-16 15:41:16,196 | INFO |     +------------+-----+
+2026-12-16 15:41:16,197 | INFO |     |    category|count|
+2026-12-16 15:41:16,198 | INFO |     +------------+-----+
+2026-12-16 15:41:16,199 | INFO |     |Satisfactory| 1347|
+2026-12-16 15:41:16,199 | INFO |     |        Good| 1094|
+2026-12-16 15:41:16,200 | INFO |     |    Moderate|  697|
+2026-12-16 15:41:16,200 | INFO |     |        Poor|  288|
+2026-12-16 15:41:16,200 | INFO |     |   Very Poor|  254|
+2026-12-16 15:41:16,201 | INFO |     +------------+-----+
+2026-12-16 15:41:16,201 | INFO | DONE 3. Summarise (PySpark to CSV) in 36 seconds
+2026-12-16 15:41:16,201 | INFO | START 4. Dashboard (HTML page)
+2026-12-16 15:41:16,520 | INFO |     Dashboard saved to c:\Users\prade\OneDrive\Desktop\pyspark_practice\airquality_pipeline\dashboard.html
+2026-12-16 15:41:16,520 | INFO | DONE 4. Dashboard (HTML page) in 0 seconds
+2026-12-16 15:41:16,521 | INFO | PIPELINE FINISHED in 157 seconds
+2026-12-16 16:22:08,753 | INFO | PIPELINE STARTED
+2026-12-16 16:22:08,754 | INFO | START 1. Extract (API to raw JSON)
+2026-12-16 16:23:33,709 | INFO |     Delhi: 2232 rows
+2026-12-16 16:23:33,709 | INFO |     Mumbai: 2232 rows
+2026-12-16 16:23:33,710 | INFO |     Bangalore: 2232 rows
+2026-12-16 16:23:33,710 | INFO |     Hyderabad: 2232 rows
+2026-12-16 16:23:33,711 | INFO |     Chennai: 2232 rows
+2026-12-16 16:23:33,712 | INFO |     Kolkata: 2232 rows
+2026-12-16 16:23:33,712 | INFO |     Pune: 2232 rows
+2026-12-16 16:23:33,713 | INFO |     Ahmedabad: 2232 rows
+2026-12-16 16:23:33,713 | INFO |     Jaipur: 2232 rows
+2026-12-16 16:23:33,713 | INFO |     Lucknow: 2232 rows
+2026-12-16 16:23:33,714 | INFO |     Kanpur: 2232 rows
+2026-12-16 16:23:33,714 | INFO |     Nagpur: 2232 rows
+2026-12-16 16:23:33,714 | INFO |     Indore: 2232 rows
+2026-12-16 16:23:33,715 | INFO |     Bhopal: 2232 rows
+2026-12-16 16:23:33,716 | INFO |     Patna: 2232 rows
+2026-12-16 16:23:33,717 | INFO |     Vadodara: 2232 rows
+2026-12-16 16:23:33,718 | INFO |     Surat: 2232 rows
+2026-12-16 16:23:33,718 | INFO |     Visakhapatnam: 2232 rows
+2026-12-16 16:23:33,719 | INFO |     Coimbatore: 2232 rows
+2026-12-16 16:23:33,722 | INFO |     Kochi: 2232 rows
+2026-12-16 16:23:33,723 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-16 16:23:33,723 | INFO |     Chandigarh: 2232 rows
+2026-12-16 16:23:33,724 | INFO |     Amritsar: 2232 rows
+2026-12-16 16:23:33,724 | INFO |     Ludhiana: 2232 rows
+2026-12-16 16:23:33,724 | INFO |     Guwahati: 2232 rows
+2026-12-16 16:23:33,725 | INFO |     Bhubaneswar: 2232 rows
+2026-12-16 16:23:33,725 | INFO |     Ranchi: 2232 rows
+2026-12-16 16:23:33,725 | INFO |     Raipur: 2232 rows
+2026-12-16 16:23:33,725 | INFO |     Dehradun: 2232 rows
+2026-12-16 16:23:33,728 | INFO |     Tirupati: 2232 rows
+2026-12-16 16:23:33,729 | INFO |     Vijayawada: 2232 rows
+2026-12-16 16:23:33,731 | INFO |     Madurai: 2232 rows
+2026-12-16 16:23:33,733 | INFO |     Mysuru: 2232 rows
+2026-12-16 16:23:33,734 | INFO |     Varanasi: 2232 rows
+2026-12-16 16:23:33,734 | INFO |     Agra: 2232 rows
+2026-12-16 16:23:33,735 | INFO |     Meerut: 2232 rows
+2026-12-16 16:23:33,735 | INFO |     Ghaziabad: 2232 rows
+2026-12-16 16:23:33,736 | INFO |     Faridabad: 2232 rows
+2026-12-16 16:23:33,737 | INFO |     Gurugram: 2232 rows
+2026-12-16 16:23:33,737 | INFO |     Noida: 2232 rows
+2026-12-16 16:23:33,737 | INFO |     Total size: 4.9 MB
+2026-12-16 16:23:33,737 | INFO | DONE 1. Extract (API to raw JSON) in 85 seconds
+2026-12-16 16:23:33,738 | INFO | Quality check passed: 40 raw files
+2026-12-16 16:23:33,738 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-16 16:24:02,241 | INFO |     CLEANING REPORT
+2026-12-16 16:24:02,241 | INFO |     Raw rows: 89280
+2026-12-16 16:24:02,241 | INFO |     After removing duplicate city+hour: 89280
+2026-12-16 16:24:02,241 | INFO |     After removing rows with empty values: 89280
+2026-12-16 16:24:02,241 | INFO |     After removing the incomplete last day: 88320
+2026-12-16 16:24:02,241 | INFO |     After removing negative readings: 88320
+2026-12-16 16:24:02,241 | INFO |     Top 5 highest PM10 readings
+2026-12-16 16:24:02,242 | INFO |     +---------+-------------------+------+
+2026-12-16 16:24:02,242 | INFO |     |city     |time               |pm10  |
+2026-12-16 16:24:02,242 | INFO |     +---------+-------------------+------+
+2026-12-16 16:24:02,242 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-16 16:24:02,242 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-16 16:24:02,242 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-16 16:24:02,242 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-16 16:24:02,242 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-16 16:24:02,242 | INFO |     +---------+-------------------+------+
+2026-12-16 16:24:02,242 | INFO |     only showing top 5 rows
+2026-12-16 16:24:02,242 | INFO |     Top 5 highest ozone readings
+2026-12-16 16:24:02,243 | INFO |     +------+-------------------+-----+
+2026-12-16 16:24:02,243 | INFO |     |city  |time               |ozone|
+2026-12-16 16:24:02,243 | INFO |     +------+-------------------+-----+
+2026-12-16 16:24:02,243 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-16 16:24:02,243 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-16 16:24:02,243 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-16 16:24:02,243 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-16 16:24:02,243 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-16 16:24:02,243 | INFO |     +------+-------------------+-----+
+2026-12-16 16:24:02,244 | INFO |     only showing top 5 rows
+2026-12-16 16:24:02,244 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-16 16:24:02,244 | INFO |     Rows read back: 88320
+2026-12-16 16:24:02,244 | INFO | DONE 2. Clean (PySpark to Parquet) in 29 seconds
+2026-12-16 16:24:02,244 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-16 16:24:40,402 | INFO |     Saved daily_city: 3680 rows
+2026-12-16 16:24:40,402 | INFO |     Saved city_ranking: 40 rows
+2026-12-16 16:24:40,402 | INFO |     Saved hourly_pattern: 24 rows
+2026-12-16 16:24:40,403 | INFO |     Saved monthly_trend: 4 rows
+2026-12-16 16:24:40,403 | INFO |     Most polluted 10 cities (avg PM2.5)
+2026-12-16 16:24:40,403 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,403 | INFO |     |city     |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-16 16:24:40,403 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,403 | INFO |     |Faridabad|103.2   |221.8         |24                     |92  |1   |
+2026-12-16 16:24:40,403 | INFO |     |Gurugram |103.2   |221.8         |24                     |92  |1   |
+2026-12-16 16:24:40,404 | INFO |     |Noida    |103.2   |221.8         |24                     |92  |1   |
+2026-12-16 16:24:40,404 | INFO |     |Delhi    |90.7    |178.1         |20                     |92  |2   |
+2026-12-16 16:24:40,404 | INFO |     |Agra     |87.9    |215.6         |20                     |92  |3   |
+2026-12-16 16:24:40,404 | INFO |     |Amritsar |86.5    |226.2         |19                     |92  |4   |
+2026-12-16 16:24:40,404 | INFO |     |Meerut   |85.3    |170.4         |18                     |92  |5   |
+2026-12-16 16:24:40,404 | INFO |     |Ghaziabad|85.3    |170.4         |18                     |92  |5   |
+2026-12-16 16:24:40,404 | INFO |     |Lucknow  |79.8    |212.9         |18                     |92  |6   |
+2026-12-16 16:24:40,404 | INFO |     |Patna    |79.7    |187.4         |21                     |92  |7   |
+2026-12-16 16:24:40,404 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,404 | INFO |     only showing top 10 rows
+2026-12-16 16:24:40,405 | INFO |     Cleanest 5 cities
+2026-12-16 16:24:40,405 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,405 | INFO |     |city              |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-16 16:24:40,405 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,405 | INFO |     |Thiruvananthapuram|18.1    |46.0          |0                      |92  |35  |
+2026-12-16 16:24:40,405 | INFO |     |Mysuru            |19.9    |51.5          |0                      |92  |34  |
+2026-12-16 16:24:40,406 | INFO |     |Coimbatore        |20.7    |50.4          |0                      |92  |33  |
+2026-12-16 16:24:40,406 | INFO |     |Bangalore         |23.7    |65.6          |0                      |92  |32  |
+2026-12-16 16:24:40,406 | INFO |     |Chennai           |25.1    |69.9          |0                      |92  |31  |
+2026-12-16 16:24:40,406 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-16 16:24:40,406 | INFO |     only showing top 5 rows
+2026-12-16 16:24:40,406 | INFO |     Average PM2.5 by hour of day
+2026-12-16 16:24:40,406 | INFO |     +----+--------+
+2026-12-16 16:24:40,406 | INFO |     |hour|avg_pm25|
+2026-12-16 16:24:40,407 | INFO |     +----+--------+
+2026-12-16 16:24:40,407 | INFO |     |   0|    62.9|
+2026-12-16 16:24:40,407 | INFO |     |   1|    61.6|
+2026-12-16 16:24:40,407 | INFO |     |   2|    60.4|
+2026-12-16 16:24:40,407 | INFO |     |   3|    59.4|
+2026-12-16 16:24:40,407 | INFO |     |   4|    58.6|
+2026-12-16 16:24:40,407 | INFO |     |   5|    59.0|
+2026-12-16 16:24:40,408 | INFO |     |   6|    61.2|
+2026-12-16 16:24:40,408 | INFO |     |   7|    62.4|
+2026-12-16 16:24:40,408 | INFO |     |   8|    58.1|
+2026-12-16 16:24:40,410 | INFO |     |   9|    52.1|
+2026-12-16 16:24:40,410 | INFO |     |  10|    47.2|
+2026-12-16 16:24:40,410 | INFO |     |  11|    43.5|
+2026-12-16 16:24:40,411 | INFO |     |  12|    41.1|
+2026-12-16 16:24:40,411 | INFO |     |  13|    39.6|
+2026-12-16 16:24:40,411 | INFO |     |  14|    38.7|
+2026-12-16 16:24:40,412 | INFO |     |  15|    38.3|
+2026-12-16 16:24:40,412 | INFO |     |  16|    39.6|
+2026-12-16 16:24:40,413 | INFO |     |  17|    47.7|
+2026-12-16 16:24:40,413 | INFO |     |  18|    53.4|
+2026-12-16 16:24:40,413 | INFO |     |  19|    58.1|
+2026-12-16 16:24:40,413 | INFO |     |  20|    61.5|
+2026-12-16 16:24:40,413 | INFO |     |  21|    63.9|
+2026-12-16 16:24:40,414 | INFO |     |  22|    65.3|
+2026-12-16 16:24:40,414 | INFO |     |  23|    64.8|
+2026-12-16 16:24:40,414 | INFO |     +----+--------+
+2026-12-16 16:24:40,414 | INFO |     Average PM2.5 by month
+2026-12-16 16:24:40,414 | INFO |     +-------+--------+-----+
+2026-12-16 16:24:40,414 | INFO |     |  month|avg_pm25|hours|
+2026-12-16 16:24:40,414 | INFO |     +-------+--------+-----+
+2026-12-16 16:24:40,415 | INFO |     |2026-09|    32.1|15360|
+2026-12-16 16:24:40,415 | INFO |     |2026-10|    46.2|29760|
+2026-12-16 16:24:40,415 | INFO |     |2026-11|    66.7|28800|
+2026-12-16 16:24:40,415 | INFO |     |2026-12|    68.8|14400|
+2026-12-16 16:24:40,415 | INFO |     +-------+--------+-----+
+2026-12-16 16:24:40,415 | INFO |     City-days in each category
+2026-12-16 16:24:40,416 | INFO |     +------------+-----+
+2026-12-16 16:24:40,417 | INFO |     |    category|count|
+2026-12-16 16:24:40,417 | INFO |     +------------+-----+
+2026-12-16 16:24:40,417 | INFO |     |Satisfactory| 1347|
+2026-12-16 16:24:40,417 | INFO |     |        Good| 1094|
+2026-12-16 16:24:40,417 | INFO |     |    Moderate|  697|
+2026-12-16 16:24:40,418 | INFO |     |        Poor|  288|
+2026-12-16 16:24:40,418 | INFO |     |   Very Poor|  254|
+2026-12-16 16:24:40,418 | INFO |     +------------+-----+
+2026-12-16 16:24:40,418 | INFO | DONE 3. Summarise (PySpark to CSV) in 38 seconds
+2026-12-16 16:24:40,418 | INFO | START 4. Dashboard (HTML page)
+2026-12-16 16:24:40,686 | INFO |     Dashboard saved to c:\Users\prade\OneDrive\Desktop\pyspark_practice\airquality_pipeline\dashboard.html
+2026-12-16 16:24:40,687 | INFO | DONE 4. Dashboard (HTML page) in 0 seconds
+2026-12-16 16:24:40,687 | INFO | PIPELINE FINISHED in 152 seconds
+2026-12-19 18:10:20,934 | INFO | PIPELINE STARTED
+2026-12-19 18:10:20,935 | INFO | START 1. Extract (API to raw JSON)
+2026-12-19 18:11:41,877 | INFO |     Delhi: 2232 rows
+2026-12-19 18:11:41,878 | INFO |     Mumbai: 2232 rows
+2026-12-19 18:11:41,878 | INFO |     Bangalore: 2232 rows
+2026-12-19 18:11:41,879 | INFO |     Hyderabad: 2232 rows
+2026-12-19 18:11:41,879 | INFO |     Chennai: 2232 rows
+2026-12-19 18:11:41,880 | INFO |     Kolkata: 2232 rows
+2026-12-19 18:11:41,880 | INFO |     Pune: 2232 rows
+2026-12-19 18:11:41,880 | INFO |     Ahmedabad: 2232 rows
+2026-12-19 18:11:41,881 | INFO |     Jaipur: 2232 rows
+2026-12-19 18:11:41,881 | INFO |     Lucknow: 2232 rows
+2026-12-19 18:11:41,881 | INFO |     Kanpur: 2232 rows
+2026-12-19 18:11:41,882 | INFO |     Nagpur: 2232 rows
+2026-12-19 18:11:41,882 | INFO |     Indore: 2232 rows
+2026-12-19 18:11:41,882 | INFO |     Bhopal: 2232 rows
+2026-12-19 18:11:41,882 | INFO |     Patna: 2232 rows
+2026-12-19 18:11:41,883 | INFO |     Vadodara: 2232 rows
+2026-12-19 18:11:41,883 | INFO |     Surat: 2232 rows
+2026-12-19 18:11:41,883 | INFO |     Visakhapatnam: 2232 rows
+2026-12-19 18:11:41,886 | INFO |     Coimbatore: 2232 rows
+2026-12-19 18:11:41,886 | INFO |     Kochi: 2232 rows
+2026-12-19 18:11:41,886 | INFO |     Thiruvananthapuram: 2232 rows
+2026-12-19 18:11:41,887 | INFO |     Chandigarh: 2232 rows
+2026-12-19 18:11:41,887 | INFO |     Amritsar: 2232 rows
+2026-12-19 18:11:41,888 | INFO |     Ludhiana: 2232 rows
+2026-12-19 18:11:41,888 | INFO |     Guwahati: 2232 rows
+2026-12-19 18:11:41,890 | INFO |     Bhubaneswar: 2232 rows
+2026-12-19 18:11:41,890 | INFO |     Ranchi: 2232 rows
+2026-12-19 18:11:41,891 | INFO |     Raipur: 2232 rows
+2026-12-19 18:11:41,891 | INFO |     Dehradun: 2232 rows
+2026-12-19 18:11:41,892 | INFO |     Tirupati: 2232 rows
+2026-12-19 18:11:41,894 | INFO |     Vijayawada: 2232 rows
+2026-12-19 18:11:41,895 | INFO |     Madurai: 2232 rows
+2026-12-19 18:11:41,895 | INFO |     Mysuru: 2232 rows
+2026-12-19 18:11:41,896 | INFO |     Varanasi: 2232 rows
+2026-12-19 18:11:41,896 | INFO |     Agra: 2232 rows
+2026-12-19 18:11:41,896 | INFO |     Meerut: 2232 rows
+2026-12-19 18:11:41,897 | INFO |     Ghaziabad: 2232 rows
+2026-12-19 18:11:41,897 | INFO |     Faridabad: 2232 rows
+2026-12-19 18:11:41,898 | INFO |     Gurugram: 2232 rows
+2026-12-19 18:11:41,898 | INFO |     Noida: 2232 rows
+2026-12-19 18:11:41,899 | INFO |     Total size: 4.9 MB
+2026-12-19 18:11:41,899 | INFO | DONE 1. Extract (API to raw JSON) in 81 seconds
+2026-12-19 18:11:41,900 | INFO | Quality check passed: 40 raw files
+2026-12-19 18:11:41,901 | INFO | START 2. Clean (PySpark to Parquet)
+2026-12-19 18:12:13,607 | INFO |     CLEANING REPORT
+2026-12-19 18:12:13,607 | INFO |     Raw rows: 89280
+2026-12-19 18:12:13,607 | INFO |     After removing duplicate city+hour: 89280
+2026-12-19 18:12:13,607 | INFO |     After removing rows with empty values: 89280
+2026-12-19 18:12:13,607 | INFO |     After removing the incomplete last day: 88320
+2026-12-19 18:12:13,608 | INFO |     After removing negative readings: 88320
+2026-12-19 18:12:13,608 | INFO |     Top 5 highest PM10 readings
+2026-12-19 18:12:13,608 | INFO |     +---------+-------------------+------+
+2026-12-19 18:12:13,608 | INFO |     |city     |time               |pm10  |
+2026-12-19 18:12:13,608 | INFO |     +---------+-------------------+------+
+2026-12-19 18:12:13,608 | INFO |     |Faridabad|2026-10-11 17:00:00|1236.8|
+2026-12-19 18:12:13,609 | INFO |     |Gurugram |2026-10-11 17:00:00|1236.8|
+2026-12-19 18:12:13,609 | INFO |     |Noida    |2026-10-11 17:00:00|1236.8|
+2026-12-19 18:12:13,609 | INFO |     |Ludhiana |2026-10-15 19:00:00|1177.2|
+2026-12-19 18:12:13,609 | INFO |     |Ludhiana |2026-10-15 20:00:00|1154.8|
+2026-12-19 18:12:13,609 | INFO |     +---------+-------------------+------+
+2026-12-19 18:12:13,609 | INFO |     only showing top 5 rows
+2026-12-19 18:12:13,609 | INFO |     Top 5 highest ozone readings
+2026-12-19 18:12:13,610 | INFO |     +------+-------------------+-----+
+2026-12-19 18:12:13,610 | INFO |     |city  |time               |ozone|
+2026-12-19 18:12:13,610 | INFO |     +------+-------------------+-----+
+2026-12-19 18:12:13,611 | INFO |     |Mumbai|2026-10-19 14:00:00|618.0|
+2026-12-19 18:12:13,611 | INFO |     |Mumbai|2026-10-19 15:00:00|604.0|
+2026-12-19 18:12:13,611 | INFO |     |Mumbai|2026-10-19 13:00:00|591.0|
+2026-12-19 18:12:13,611 | INFO |     |Mumbai|2026-10-15 14:00:00|576.0|
+2026-12-19 18:12:13,612 | INFO |     |Mumbai|2026-10-09 14:00:00|568.0|
+2026-12-19 18:12:13,612 | INFO |     +------+-------------------+-----+
+2026-12-19 18:12:13,612 | INFO |     only showing top 5 rows
+2026-12-19 18:12:13,613 | INFO |     Saved clean data to c:/Users/prade/OneDrive/Desktop/pyspark_practice/airquality_pipeline/data/clean/airquality
+2026-12-19 18:12:13,613 | INFO |     Rows read back: 88320
+2026-12-19 18:12:13,613 | INFO | DONE 2. Clean (PySpark to Parquet) in 32 seconds
+2026-12-19 18:12:13,614 | INFO | START 3. Summarise (PySpark to CSV)
+2026-12-19 18:12:54,322 | INFO |     Saved daily_city: 3680 rows
+2026-12-19 18:12:54,322 | INFO |     Saved city_ranking: 40 rows
+2026-12-19 18:12:54,322 | INFO |     Saved hourly_pattern: 24 rows
+2026-12-19 18:12:54,322 | INFO |     Saved monthly_trend: 4 rows
+2026-12-19 18:12:54,322 | INFO |     Most polluted 10 cities (avg PM2.5)
+2026-12-19 18:12:54,323 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,323 | INFO |     |city     |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-19 18:12:54,323 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,323 | INFO |     |Gurugram |105.9   |221.8         |26                     |92  |1   |
+2026-12-19 18:12:54,323 | INFO |     |Noida    |105.9   |221.8         |26                     |92  |1   |
+2026-12-19 18:12:54,323 | INFO |     |Faridabad|105.8   |221.8         |26                     |92  |2   |
+2026-12-19 18:12:54,323 | INFO |     |Delhi    |92.6    |178.1         |22                     |92  |3   |
+2026-12-19 18:12:54,323 | INFO |     |Agra     |91.4    |215.6         |22                     |92  |4   |
+2026-12-19 18:12:54,324 | INFO |     |Amritsar |88.0    |226.2         |20                     |92  |5   |
+2026-12-19 18:12:54,324 | INFO |     |Meerut   |86.6    |170.4         |20                     |92  |6   |
+2026-12-19 18:12:54,324 | INFO |     |Ghaziabad|86.6    |170.4         |20                     |92  |6   |
+2026-12-19 18:12:54,324 | INFO |     |Lucknow  |82.8    |212.9         |19                     |92  |7   |
+2026-12-19 18:12:54,324 | INFO |     |Patna    |82.5    |187.4         |24                     |92  |8   |
+2026-12-19 18:12:54,324 | INFO |     +---------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,324 | INFO |     only showing top 10 rows
+2026-12-19 18:12:54,325 | INFO |     Cleanest 5 cities
+2026-12-19 18:12:54,325 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,325 | INFO |     |city              |avg_pm25|worst_day_pm25|very_poor_or_worse_days|days|rank|
+2026-12-19 18:12:54,325 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,325 | INFO |     |Thiruvananthapuram|18.4    |46.0          |0                      |92  |37  |
+2026-12-19 18:12:54,325 | INFO |     |Mysuru            |20.4    |51.5          |0                      |92  |36  |
+2026-12-19 18:12:54,325 | INFO |     |Coimbatore        |21.2    |50.4          |0                      |92  |35  |
+2026-12-19 18:12:54,326 | INFO |     |Bangalore         |24.1    |65.6          |0                      |92  |34  |
+2026-12-19 18:12:54,326 | INFO |     |Chennai           |25.3    |69.9          |0                      |92  |33  |
+2026-12-19 18:12:54,326 | INFO |     +------------------+--------+--------------+-----------------------+----+----+
+2026-12-19 18:12:54,326 | INFO |     only showing top 5 rows
+2026-12-19 18:12:54,326 | INFO |     Average PM2.5 by hour of day
+2026-12-19 18:12:54,326 | INFO |     +----+--------+
+2026-12-19 18:12:54,327 | INFO |     |hour|avg_pm25|
+2026-12-19 18:12:54,327 | INFO |     +----+--------+
+2026-12-19 18:12:54,327 | INFO |     |   0|    64.5|
+2026-12-19 18:12:54,327 | INFO |     |   1|    63.2|
+2026-12-19 18:12:54,327 | INFO |     |   2|    62.0|
+2026-12-19 18:12:54,327 | INFO |     |   3|    60.9|
+2026-12-19 18:12:54,327 | INFO |     |   4|    60.2|
+2026-12-19 18:12:54,328 | INFO |     |   5|    60.6|
+2026-12-19 18:12:54,328 | INFO |     |   6|    62.9|
+2026-12-19 18:12:54,328 | INFO |     |   7|    64.3|
+2026-12-19 18:12:54,328 | INFO |     |   8|    60.1|
+2026-12-19 18:12:54,328 | INFO |     |   9|    53.8|
+2026-12-19 18:12:54,329 | INFO |     |  10|    48.5|
+2026-12-19 18:12:54,329 | INFO |     |  11|    44.6|
+2026-12-19 18:12:54,329 | INFO |     |  12|    42.0|
+2026-12-19 18:12:54,329 | INFO |     |  13|    40.3|
+2026-12-19 18:12:54,330 | INFO |     |  14|    39.4|
+2026-12-19 18:12:54,330 | INFO |     |  15|    38.9|
+2026-12-19 18:12:54,330 | INFO |     |  16|    40.4|
+2026-12-19 18:12:54,330 | INFO |     |  17|    48.9|
+2026-12-19 18:12:54,330 | INFO |     |  18|    54.7|
+2026-12-19 18:12:54,331 | INFO |     |  19|    59.6|
+2026-12-19 18:12:54,331 | INFO |     |  20|    63.1|
+2026-12-19 18:12:54,331 | INFO |     |  21|    65.6|
+2026-12-19 18:12:54,331 | INFO |     |  22|    67.0|
+2026-12-19 18:12:54,332 | INFO |     |  23|    66.5|
+2026-12-19 18:12:54,332 | INFO |     +----+--------+
+2026-12-19 18:12:54,332 | INFO |     Average PM2.5 by month
+2026-12-19 18:12:54,333 | INFO |     +-------+--------+-----+
+2026-12-19 18:12:54,333 | INFO |     |  month|avg_pm25|hours|
+2026-12-19 18:12:54,333 | INFO |     +-------+--------+-----+
+2026-12-19 18:12:54,334 | INFO |     |2026-09|    32.6|12480|
+2026-12-19 18:12:54,334 | INFO |     |2026-10|    46.2|29760|
+2026-12-19 18:12:54,334 | INFO |     |2026-11|    66.7|28800|
+2026-12-19 18:12:54,335 | INFO |     |2026-12|    69.4|17280|
+2026-12-19 18:12:54,335 | INFO |     +-------+--------+-----+
+2026-12-19 18:12:54,335 | INFO |     City-days in each category
+2026-12-19 18:12:54,336 | INFO |     +------------+-----+
+2026-12-19 18:12:54,336 | INFO |     |    category|count|
+2026-12-19 18:12:54,336 | INFO |     +------------+-----+
+2026-12-19 18:12:54,336 | INFO |     |Satisfactory| 1345|
+2026-12-19 18:12:54,336 | INFO |     |        Good| 1039|
+2026-12-19 18:12:54,336 | INFO |     |    Moderate|  718|
+2026-12-19 18:12:54,337 | INFO |     |        Poor|  299|
+2026-12-19 18:12:54,337 | INFO |     |   Very Poor|  279|
+2026-12-19 18:12:54,337 | INFO |     +------------+-----+
+2026-12-19 18:12:54,337 | INFO | DONE 3. Summarise (PySpark to CSV) in 41 seconds
+2026-12-19 18:12:54,338 | INFO | START 4. Dashboard (HTML page)
+2026-12-19 18:12:54,573 | INFO |     Dashboard saved to c:\Users\prade\OneDrive\Desktop\pyspark_practice\airquality_pipeline\dashboard.html
+2026-12-19 18:12:54,574 | INFO | DONE 4. Dashboard (HTML page) in 0 seconds
+2026-12-19 18:12:54,574 | INFO | PIPELINE FINISHED in 154 seconds
