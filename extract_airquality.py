@@ -1,8 +1,15 @@
 import json
 import os
+import ssl
 import time
 import urllib.request
 from datetime import datetime, timezone
+
+try:
+    import certifi
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 RAW_DIR = os.path.join(BASE, "data", "raw")
@@ -28,6 +35,25 @@ CITIES = {
     "Noida": (28.54, 77.39),
 }
 
+
+def fetch_json(url, retries=4, base_delay=2.0):
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={"User-Agent": "india-airquality-pipeline/1.0"},
+            )
+            with urllib.request.urlopen(req, timeout=45, context=SSL_CONTEXT) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except Exception as exc:
+            last_err = exc
+            if attempt == retries:
+                break
+            time.sleep(base_delay * attempt)
+    raise last_err
+
+
 total_bytes = 0
 failed = []
 
@@ -43,8 +69,7 @@ for city, (lat, lon) in CITIES.items():
         "&timezone=Asia%2FKolkata"
     )
     try:
-        with urllib.request.urlopen(url, timeout=30) as response:
-            data = json.loads(response.read())
+        data = fetch_json(url)
         data["city"] = city
         data["fetched_at"] = datetime.now(timezone.utc).isoformat()
         path = os.path.join(RAW_DIR, f"{city}.json")
@@ -55,7 +80,7 @@ for city, (lat, lon) in CITIES.items():
     except Exception as e:
         failed.append(city)
         print(f"{city}: FAILED ({e})")
-    time.sleep(0.5)
+    time.sleep(1.0)
 
 print(f"Total size: {total_bytes / (1024 * 1024):.1f} MB")
 if failed:
