@@ -1,0 +1,7 @@
+data/raw/
+data/clean/
+pipeline.log
+_pycache_/
+*.pyc
+*.crc
+_SUCCESS
