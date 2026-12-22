@@ -74,7 +74,7 @@ jobs:
           )
 
           with smtplib.SMTP_SSL('smtp.gmail.com', 465, timeout=30) as server:
-            server.login(user, password)
+              server.login(user, password)
               server.send_message(msg)
           print('Email report sent.')
-          " 
+          "
