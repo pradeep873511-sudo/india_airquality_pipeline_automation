@@ -61,5 +61,15 @@ Check your daily email digest or open dashboard.html for the latest insights: mo
 - Load summary tables into a warehouse such as BigQuery for historical partitioning.
 - Add optional fixed date-range parameters and email-alert thresholds (for example, trigger an extra notice when Severe days spike).
 
+##Evidence
+- <img width="887" height="772" alt="image" src="https://github.com/user-attachments/assets/6cf3029c-b1ae-481b-9ff3-2a92ef94b280" />
+
+- <img width="946" height="917" alt="image" src="https://github.com/user-attachments/assets/0a9ae058-6250-443d-83cd-0a2e30fadd4d" />
+
+- <img width="916" height="902" alt="image" src="https://github.com/user-attachments/assets/d666b042-7b1f-4641-b694-c76e0e0a6472" />
+
+- <img width="912" height="352" alt="image" src="https://github.com/user-attachments/assets/4de19fa8-5a54-4ae0-8c36-4db8b729e1f6" />
+
+- <img width="1600" height="494" alt="image" src="https://github.com/user-attachments/assets/7a2f8692-efe6-4283-8c8c-a7f0d6f1ee96" />
 
 Author: Pradeep K (linkedin.com/in/pradeep-kandukuri)
